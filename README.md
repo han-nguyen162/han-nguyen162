@@ -89,7 +89,7 @@ My personal portfolio website showcasing my experience, projects, and technical 
 
 - 🌐 [Portfolio](https://github.com/han-nguyen162/Portfolio)
 - 💻 [GitHub](https://github.com/han-nguyen162)
-- 💼 LinkedIn: *Add your LinkedIn profile here*
+- 💼 [LinkedIn](https://www.linkedin.com/in/hannguyen12/)
 - 📧 Email: *Add your preferred email here*
 
 ---
