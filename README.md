@@ -101,8 +101,12 @@ My personal portfolio website showcasing my experience, projects, and technical 
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=han-nguyen162&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="Han's GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=han-nguyen162&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Han's most used languages" />
+  <a href="https://github.com/han-nguyen162?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View my GitHub repositories" />
+  </a>
+  <a href="https://github.com/han-nguyen162?tab=overview&from=2026-01-01&to=2026-12-31">
+    <img src="https://img.shields.io/badge/View%20my%20contributions-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="View my GitHub contributions" />
+  </a>
 </p>
 
 ## Let's Connect
