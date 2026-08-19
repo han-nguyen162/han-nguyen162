@@ -19,7 +19,7 @@
 
 ## About Me
 
-I'm a junior at the **University of South Florida** studying **Computer Science** after transitioning from Finance. I enjoy building software, solving challenging problems, and applying technology to healthcare, data, and real-world products.
+I'm a junior at the **University of South Florida** studying **Computer Science** after transitioning from Finance. I enjoy building software, solving challenging problems, and applying technology to solve real-world problems.
 
 - 🎓 Computer Science student at the **University of South Florida** — Class of 2028
 - 💻 **Software Engineer Intern at Microsoft** — Summer 2026
@@ -73,6 +73,18 @@ Participated in Deloitte's Discovery Internship program and gained early exposur
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## Featured Projects
+
+### 🌟 Top Projects
+
+### [TestSenseAI](https://github.com/han-nguyen162/TestSenseAI)
+
+An AI-powered testing solution designed to enhance software quality assurance and testing processes.
+
+### [HorizonRAG](https://github.com/han-nguyen162/horizonrag)
+
+A retrieval-augmented generation (RAG) framework that combines large language models with information retrieval for enhanced AI capabilities.
+
+### Other Notable Projects
 
 ### [SQL Data Warehouse Project](https://github.com/han-nguyen162/sql-data-warehouse-project)
 
