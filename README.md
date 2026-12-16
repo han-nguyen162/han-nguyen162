@@ -86,6 +86,10 @@ A retrieval-augmented generation (RAG) framework that combines large language mo
 
 ### Other Notable Projects
 
+### [Mini SQL Engine](https://github.com/han-nguyen162/mini-sql-engine)
+
+A C++17 SQL query engine built from scratch, with a lexer, recursive-descent parser, predicate-pushdown planner, and relational-algebra executor for joins, aggregation, sorting, and projection over CSV data.
+
 ### [SQL Data Warehouse Project](https://github.com/han-nguyen162/sql-data-warehouse-project)
 
 Designed and built a modern SQL Server data warehouse with ETL processes, data modeling, and analytics.
