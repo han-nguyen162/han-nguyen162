@@ -27,6 +27,19 @@ I build the **database systems and backend infrastructure** that applications ru
  
 ---
  
+## 💼 Experience
+ 
+**🟦 Microsoft — Software Engineer Intern** · *Azure Database for PostgreSQL* · Summer 2026
+Validated a vertical autoscaling controller from cgroup v2 and PostgreSQL telemetry, and built read-only **MCP agents** that surface business metrics through safe, allowlisted tools.
+ 
+**🔬 Moffitt Cancer Center — Software / ML Research Assistant** · 2026
+Delivered a full-stack clinical research platform (React/TypeScript, Node.js, PostgreSQL) centralizing **5K+ participant records** into a searchable, auditable system.
+ 
+**🟢 Deloitte — Discovery Intern** · Summer 2025
+Engineered data ingestion and validation pipelines handling **40K+ daily events**, and optimized Snowflake SQL joins for **~35% faster** queries.
+ 
+---
+ 
 ## 🛠️ Tech Stack
  
 <div align="center">
@@ -70,17 +83,6 @@ A retrieval-augmented generation framework combining large language models with 
  
 ### 🧓 [AGEent](https://github.com/han-nguyen162/seniorcare-hackathon) · `Amazon Nova · 3rd Place`
 An AI voice assistant helping seniors navigate government benefits, with Nova Sonic voice input and Nova Act agentic form-filling.
- 
----
- 
-## 📊 GitHub Stats
- 
-<div align="center">
- 
-![Han's GitHub stats](https://github-readme-stats.vercel.app/api?username=han-nguyen162&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&title_color=FF5C8A&icon_color=64E3A1)
-![GitHub Streak](https://streak-stats.demolab.com/?user=han-nguyen162&hide_border=true&theme=tokyonight&ring=FF5C8A&fire=FF5C8A&currStreakLabel=64E3A1)
- 
-</div>
  
 ---
  
