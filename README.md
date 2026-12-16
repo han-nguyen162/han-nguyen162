@@ -1,138 +1,102 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Han Nguyen — Computer Science Student, Software Engineer, and Researcher" width="100%" />
-</p>
-
-<h1 align="center">Hi, I'm Han Nguyen 👋</h1>
-
-<p align="center">
-  <strong>Computer Science Student · Software Engineer · Researcher</strong><br>
-  University of South Florida · Class of 2028
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/hannguyen12/">LinkedIn</a> ·
-  <a href="https://github.com/han-nguyen162">GitHub</a> ·
-  <a href="https://github.com/han-nguyen162/Portfolio">Portfolio</a>
-</p>
-
-> **I focus on improving myself instead of blaming others. Every challenge is an opportunity to learn, take responsibility, and become better than I was yesterday.**
-
-## About Me
-
-I'm a junior at the **University of South Florida** studying **Computer Science** after transitioning from Finance. I enjoy building software, solving challenging problems, and applying technology to solve real-world problems.
-
-- 🎓 Computer Science student at the **University of South Florida** — Class of 2028
-- 💻 **Software Engineer Intern at Microsoft** — Summer 2026
-- 🔬 **Research Assistant at Moffitt Cancer Center**, researching oral cancer in men
-- 🌟 Former **Discovery Intern at Deloitte** during my freshman summer
-- 🚀 Interested in software engineering, artificial intelligence, data, and healthcare technology
-- 🌱 Currently strengthening my skills in C#, .NET, system design, full-stack development, and data engineering
-
-## Experience
-
-### Microsoft — Software Engineer Intern
-**Summer 2026**
-
-Gained professional experience developing software, collaborating with engineering teams, and solving technical problems in a large-scale engineering environment.
-
-### Moffitt Cancer Center — Research Assistant
-
-Conducting research related to oral cancer in men and contributing to work at the intersection of data, technology, and healthcare research.
-
-### Deloitte — Discovery Intern
-**Freshman Summer**
-
-Participated in Deloitte's Discovery Internship program and gained early exposure to consulting, technology, and professional problem-solving.
-
-## What I'm Building
-
-- 🏗️ Data warehouse and analytics projects using SQL Server
-- 💻 Full-stack applications with TypeScript and JavaScript
-- 🧠 Software projects exploring AI and healthcare technology
-- 🔬 Data-driven research tools and analyses related to cancer research
-
-## Tech Stack
-
-### Languages
-
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-
-### Frameworks, Data & Tools
-
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-## Featured Projects
-
-### 🌟 Top Projects
-
-### [TestSenseAI](https://github.com/han-nguyen162/TestSenseAI)
-
-An AI-powered testing solution designed to enhance software quality assurance and testing processes.
-
-### [HorizonRAG](https://github.com/han-nguyen162/horizonrag)
-
-A retrieval-augmented generation (RAG) framework that combines large language models with information retrieval for enhanced AI capabilities.
-
-### Other Notable Projects
-
-### [Mini SQL Engine](https://github.com/han-nguyen162/mini-sql-engine)
-
-A C++17 SQL query engine built from scratch, with a lexer, recursive-descent parser, predicate-pushdown planner, and relational-algebra executor for joins, aggregation, sorting, and projection over CSV data.
-
-### [SQL Data Warehouse Project](https://github.com/han-nguyen162/sql-data-warehouse-project)
-
-Designed and built a modern SQL Server data warehouse with ETL processes, data modeling, and analytics.
-
-### [Vendor Performance Data Analytics](https://github.com/han-nguyen162/Vendor-Performance-Data-Analytics)
-
-Analyzed vendor performance and business metrics to turn data into actionable insights.
-
-### [Resume2Path](https://github.com/han-nguyen162/Resume2Path)
-
-A TypeScript application designed to connect resumes with potential career paths.
-
-### [Portfolio](https://github.com/han-nguyen162/Portfolio)
-
-My personal portfolio website showcasing my experience, projects, and technical interests.
-
-## Currently Learning
-
-- C# and .NET development
-- Object-oriented design and data structures
-- Cloud technologies and system design
-- Machine learning applications in healthcare
-- Building scalable, user-focused software
-
-## GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/han-nguyen162?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View my GitHub repositories" />
-  </a>
-  <a href="https://github.com/han-nguyen162?tab=overview&from=2026-01-01&to=2026-12-31">
-    <img src="https://img.shields.io/badge/View%20my%20contributions-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="View my GitHub contributions" />
-  </a>
-</p>
-
-## Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/hannguyen12/"><img src="https://img.shields.io/badge/LinkedIn-hannguyen12-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/han-nguyen162"><img src="https://img.shields.io/badge/GitHub-han--nguyen162-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/han-nguyen162/Portfolio"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-</p>
-
+<div align="center">
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=FF5C8A&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Han+Nguyen+%F0%9F%91%8B;Software+Engineer+%C2%B7+Infra+%26+Databases;I+build+the+layer+underneath.;Query+engines%2C+cloud+infra%2C+AI+agents." alt="typing" />
+ 
+### 🎓 Computer Science &amp; Economics @ University of South Florida · Class of 2028
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hannguyen12/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5C8A?style=for-the-badge&logo=netlify&logoColor=white)](https://hannguyenportfolio.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hanmainguyen107@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=han-nguyen162&color=ff5c8a&style=for-the-badge&label=PROFILE+VIEWS)
+ 
+</div>
+ 
+> *I came to CS from finance, then realized I'd rather build the tools than just use them. Systems, databases, the layer underneath.*
+ 
 ---
-
-⭐ Thanks for visiting my profile!
+ 
+## 🧠 About Me
+ 
+I build the **database systems and backend infrastructure** that applications run on, and the **AI agents** that bring models into reliable production. I transitioned from Finance into CS and fell for the systems layer.
+ 
+- 💻 Software Engineer Intern @ **Microsoft — Azure Database for PostgreSQL** (Summer 2026)
+- 🔬 Software / ML Research Assistant @ **Moffitt Cancer Center**
+- 🌟 Former Discovery Intern @ **Deloitte**
+- 🚀 Into distributed databases, query optimization, cloud infrastructure, and AI infrastructure / agents
+- 🎯 GPA 4.0 · seeking Summer 2027 SWE internships
+ 
+---
+ 
+## 🛠️ Tech Stack
+ 
+<div align="center">
+ 
+**Languages**
+ 
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+ 
+**Systems · Databases · Cloud**
+ 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![CockroachDB](https://img.shields.io/badge/CockroachDB-6933FF?style=for-the-badge&logo=cockroachlabs&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+ 
+</div>
+ 
+---
+ 
+## 🚀 Featured Projects
+ 
+### ⚙️ [Mini SQL Engine](https://github.com/han-nguyen162/mini-sql-engine) · `C++`
+A SQL query engine built from scratch: **lexer → recursive-descent parser (AST) → predicate-pushdown planner → relational-algebra executor**, running SELECT / WHERE / JOIN / GROUP BY / ORDER BY over CSV data through an interactive REPL. Cross-validated against SQLite.
+ 
+### 🧪 [TestSense AI](https://github.com/han-nguyen162/TestSenseAI) · `CockroachDB × AWS`
+A RAG testing agent on CockroachDB's distributed vector indexing, generating tests from 150+ historical bugs on a serverless AWS pipeline.
+ 
+### 🔎 [HorizonRAG](https://github.com/han-nguyen162/horizonrag) · `RAG`
+A retrieval-augmented generation framework combining large language models with information retrieval.
+ 
+### 🧓 [AGEent](https://github.com/han-nguyen162/seniorcare-hackathon) · `Amazon Nova · 3rd Place`
+An AI voice assistant helping seniors navigate government benefits, with Nova Sonic voice input and Nova Act agentic form-filling.
+ 
+---
+ 
+## 📊 GitHub Stats
+ 
+<div align="center">
+ 
+![Han's GitHub stats](https://github-readme-stats.vercel.app/api?username=han-nguyen162&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&title_color=FF5C8A&icon_color=64E3A1)
+![GitHub Streak](https://streak-stats.demolab.com/?user=han-nguyen162&hide_border=true&theme=tokyonight&ring=FF5C8A&fire=FF5C8A&currStreakLabel=64E3A1)
+ 
+</div>
+ 
+---
+ 
+## 📚 Currently Learning
+Database internals (CMU 15-445) · distributed systems · system design · query optimization
+ 
+---
+ 
+<div align="center">
+ 
+### 🤝 Let's build something.
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hannguyen12/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5C8A?style=for-the-badge&logo=netlify&logoColor=white)](https://hannguyenportfolio.netlify.app/)
+ 
+⭐ *Thanks for visiting my profile!*
+ 
+</div>
+ 
