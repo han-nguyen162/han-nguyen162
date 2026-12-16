@@ -88,10 +88,10 @@ An AI voice assistant helping seniors navigate government benefits, with Nova So
 
 ## 🏆 Awards &amp; Honors
 
-- 🥉 **Amazon Nova AI Hackathon** — 3rd Place, Voice AI track
+- **Amazon Nova AI Hackathon**
+- **CockroachDB & AWS Hackathon**
 - 🎓 **Goldman Sachs** — Emerging Leaders Scholar
 - 📈 **Bloomberg Global Trading Challenge** — 69th worldwide
-- 🏅 **HackUSF** — Top Finalist
 
 ---
 
